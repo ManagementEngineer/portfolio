@@ -2,10 +2,10 @@
 // which was taken from each project's code. Kuvai is described in prose only.
 
 export const opening = {
-  keys: ['AI engineer', 'Kuvai', 'Toronto'],
+  keys: ['AI engineer and product', 'Kuvai', 'Toronto'],
   claim: 'A developer with a product hat. Customer obsession and ownership: that is how I look at my work.',
   statement:
-    "AI engineer who has worked at every level: the plant floor, the executive table, and the customer's inbox.",
+    "AI engineer and product person who has worked at every level: the plant floor, the executive table, and the customer's inbox.",
   paras: [
     "I started in operations. At Toyota and at Amazon I worked beside front-line associates, where a change only counts if the person doing the job can use it. At Kuvai I report to the CTO and CEO and help decide what we build. On my own product I answer paying customers myself.",
     'I learned both at Amazon: start with the customer and work backwards, and never say "that is not my job". From Toyota I keep Toyota Business Practices, the eight steps Toyota uses to solve a problem, and continuous improvement, even now that code is so easy to remake. I carry them into every problem I solve, AI included. Here are the eight steps as I ran them at Toyota in 2018, on paint equipment being converted for the 2019 RAV4:',
@@ -71,7 +71,7 @@ export const range: RangeRow[] = [
     years: '2022 – present',
     who: 'Paying customers',
     text: 'I answer every support email and refund request myself. One refund became a product rule with a test behind it.',
-    fig: { value: '537', what: 'paying accounts, of 3,835 registered', window: '27 Feb – 4 Sep 2026', source: 'own reports' },
+    fig: { value: '647', what: 'accounts have paid, of 4,846 registered', window: '27 Feb – 17 Dec 2026', source: 'own reports' },
   },
 ]
 
@@ -165,11 +165,11 @@ export const projects: Project[] = [
     ],
     figs: [
       {
-        value: '14%',
-        what: 'paid, 537 of 3,835 registered accounts',
-        window: '27 Feb – 4 Sep 2026',
+        value: '13%',
+        what: 'paid, 647 of 4,846 registered accounts',
+        window: '27 Feb – 17 Dec 2026',
         source: 'own reports',
-        popoy: '537 people paid. Nobody made them.',
+        popoy: '647 people paid. Nobody made them.',
       },
       {
         value: '526,800',
@@ -505,7 +505,7 @@ export const capabilities: { asked: string; where: string; more?: string; link?:
   {
     asked: 'Working directly with customers',
     more: 'He answers every support email. One refund became a tested rule.',
-    where: 'Support, refunds and pricing for 537 paying accounts on',
+    where: 'Support, refunds and pricing for 647 accounts that have paid on',
     link: { label: 'Fantasy League Lottery', href: '#fll' },
   },
   {
