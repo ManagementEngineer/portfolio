@@ -62,7 +62,7 @@ export const range: RangeRow[] = [
     role: 'AI engineering and product',
     years: '2024 – present',
     who: 'The CTO and the CEO',
-    text: "I joined pre-seed, before the company had its first investor, and I report to both. I convinced the CTO to move the product from Streamlit to JavaScript and built the engineering team's AI development pipeline, from Jira ticket to a deploy on QA.",
+    text: "I joined pre-seed as a founding engineer, before the company had its first investor, and I report to both. I convinced the CTO to move the product from Streamlit to JavaScript and built the engineering team's AI development pipeline, from Jira ticket to a deploy on QA.",
   },
   {
     place: 'Fantasy League Lottery',
@@ -117,7 +117,7 @@ export const projects: Project[] = [
     years: '2024 – present',
     paras: [
       'Kuvai lets a business build a team of AI teammates, such as an assistant, a bookkeeper or a research analyst. You give each one a role, instructions and your documents, and it chats, runs tasks on a schedule, watches the web and pulls data out of files. It runs on web, Mac and iPhone.',
-      "I joined pre-seed, before the company had its first investor. I report to the CTO and CEO, and my work runs from engineering to product. I helped decide the tech stack and build the product. I also built the engineering team's AI development pipeline end to end: it starts by picking up a Jira ticket and ends with a deploy on QA. Automated Playwright tests run along the way, and each pull request carries screenshots, and videos when needed, as proof the change works.",
+      "I joined pre-seed as a founding engineer, before the company had its first investor. I report to the CTO and CEO, and my work runs from engineering to product. I helped decide the tech stack and build the product. I also built the engineering team's AI development pipeline end to end: it starts by picking up a Jira ticket and ends with a deploy on QA. Automated Playwright tests run along the way, and each pull request carries screenshots, and videos when needed, as proof the change works.",
       'Kuvai is a team effort, and I believe a great team makes great products. You build better things when you use each member\'s strength.',
       'I also led the macOS and iOS builds, from the first build through App Store submission to approval.',
       'I started on GPT-3.5, when context management, prompt engineering and RAG were problems you felt every day and solved by hand. I was one of the first users of the AI SDK, and I convinced our CTO to move the product from Streamlit in Python to JavaScript.',
@@ -160,7 +160,7 @@ export const projects: Project[] = [
     role: 'Founder, solo, end to end',
     years: '2022 – present',
     paras: [
-      'Every fantasy league has to decide who drafts first, and it usually ends in an argument. A commissioner sets the odds, the server seals the draw, and the whole league watches the reveal together. More than 43,900 lotteries have been run on it. At a standard 12 teams a league, that is over half a million draft spots decided.',
+      'Every fantasy league has to decide who drafts first, and it usually ends in an argument. A commissioner sets the odds, the server seals the draw, and the whole league watches the reveal together. More than 43,900 lotteries have been run on it, and 28,824 people used it in 2026 alone (Google Analytics users, 1 Jan to 17 Dec). At a standard 12 teams a league, that is over half a million draft spots decided.',
       'I wrote the core of it by hand, before AI coding tools existed. Leagues kept using it for years with nobody touching it. In 2026 I added a paid tier and brought in an agent team to help me build on top of that core. I still run all of it: product, engineering, pricing and support.',
     ],
     figs: [
@@ -541,7 +541,7 @@ export const experience: { years: string; role: string; org: string; note?: stri
     years: '2024 – present',
     role: 'AI Engineering and Product',
     org: 'Kuvai, Toronto',
-    more: 'Joined pre-seed. Moved the product off Streamlit. Led the Mac and iPhone apps through App Store approval.',
+    more: 'Founding engineer, joined pre-seed. Moved the product off Streamlit. Led the Mac and iPhone apps through App Store approval.',
   },
   {
     years: '2022 – present',
