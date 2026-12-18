@@ -2,7 +2,7 @@
 // which was taken from each project's code. Kuvai is described in prose only.
 
 export const opening = {
-  keys: ['AI engineer and product', 'Kuvai', 'Toronto'],
+  keys: ['AI engineering and product', 'Kuvai', 'Toronto'],
   claim: 'A developer with a product hat. Customer obsession and ownership: that is how I look at my work.',
   statement:
     "AI engineer and product person who has worked at every level: the plant floor, the executive table, and the customer's inbox.",
@@ -59,7 +59,7 @@ export const range: RangeRow[] = [
   {
     place: 'Kuvai',
     url: 'https://kuvai.com',
-    role: 'AI engineer',
+    role: 'AI engineering and product',
     years: '2024 – present',
     who: 'The CTO and the CEO',
     text: "I joined pre-seed, before the company had its first investor, and I report to both. I convinced the CTO to move the product from Streamlit to JavaScript and built the engineering team's AI development pipeline, from Jira ticket to a deploy on QA.",
@@ -113,7 +113,7 @@ export const projects: Project[] = [
   {
     id: 'kuvai',
     name: 'Kuvai',
-    role: 'AI engineer',
+    role: 'AI engineering and product',
     years: '2024 – present',
     paras: [
       'Kuvai lets a business build a team of AI teammates, such as an assistant, a bookkeeper or a research analyst. You give each one a role, instructions and your documents, and it chats, runs tasks on a schedule, watches the web and pulls data out of files. It runs on web, Mac and iPhone.',
@@ -539,7 +539,7 @@ export const capabilities: { asked: string; where: string; more?: string; link?:
 export const experience: { years: string; role: string; org: string; note?: string; more?: string }[] = [
   {
     years: '2024 – present',
-    role: 'AI Engineer',
+    role: 'AI Engineering and Product',
     org: 'Kuvai, Toronto',
     more: 'Joined pre-seed. Moved the product off Streamlit. Led the Mac and iPhone apps through App Store approval.',
   },
