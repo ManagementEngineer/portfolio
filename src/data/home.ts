@@ -160,7 +160,7 @@ export const projects: Project[] = [
     role: 'Founder, solo, end to end',
     years: '2022 – present',
     paras: [
-      'Every fantasy league has to decide who drafts first, and it usually ends in an argument. A commissioner sets the odds, the server seals the draw, and the whole league watches the reveal together. More than 43,900 lotteries have been run on it, and 28,824 people used it in 2026 alone (Google Analytics users, 1 Jan to 17 Dec). At a standard 12 teams a league, that is over half a million draft spots decided.',
+      'Every fantasy league has to decide who drafts first, and it usually ends in an argument. A commissioner sets the odds, the server seals the draw, and the whole league watches the reveal together. More than 43,900 lotteries have been run on it, and 75,652 people have used it since 2022 (Google Analytics users, to 17 Dec 2026). At a standard 12 teams a league, that is over half a million draft spots decided.',
       'I wrote the core of it by hand, before AI coding tools existed. Leagues kept using it for years with nobody touching it. In 2026 I added a paid tier and brought in an agent team to help me build on top of that core. I still run all of it: product, engineering, pricing and support.',
     ],
     figs: [
