@@ -707,6 +707,10 @@ main > section.hero {
   --c: var(--yellow);
 }
 
+.project--lolanati {
+  --c: #d6336c;
+}
+
 .project__head {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
